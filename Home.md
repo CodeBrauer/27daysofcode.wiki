@@ -17,9 +17,19 @@ Or like wordpress `wp-config.php` files - so my I just copy them - execute my sc
 
 ### - Create Cron UI Element (JS)
 
+Creating a cron line can be hard if it get's complex - this should help
+
 ### - Learn / Use PHP Generators
 
+For better performance in importing/batch processing scripts
+
 ### - Ad generator (PHP)
+
+Pass a text, button text, image and a logo url and the size to generate a simple ad.
+
+### - Icon Chooser UI Element (JS)
+
+`<select>`-Elements are just so a pain for choosing an icon - this one will have a search and nice UI.
 
 Just just pass a logo, button text and a primary text - and 1-3 strong words for matching color and stock images.
 Using the flickr API or unsplash.it
