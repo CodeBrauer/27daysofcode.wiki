@@ -35,3 +35,30 @@ Pass a text, button text, image and a logo url and the size to generate a simple
 
 Just just pass a logo, button text and a primary text - and 1-3 strong words for matching color and stock images.
 Using the flickr API or unsplash.it
+
+### - Simple Captcha Class (PHP)
+
+Captcha - as simple as possible
+
+### - Wordpress Installer Script (PHP)
+
+One file & upload it to install Wordpress and predownload plugins and some security tweaks.
+
+### - PSD File Viewer (PHP)
+
+Generate a image preview from a PSD file (don't know how hard is this)
+
+### - SQL Cache Class (PHP)
+
+Simple Caching class (like Fastcache but simpler)
+
+### - 3-day/part (weekend) Project: MyVisits
+
+Similar like [Day2](https://codebrauer.github.io/100daysofcode/002_2017-01-02_PHP_Photo-Map/) - but more advanced. This project consists of:
+
+- Part 1: Simple JSON API backend with some endpoints
+- Part 2: Mobile webapp to create a visit & view visits (maybe even a cordova-based app?)
+- Part 3: View the visits on desktop website
+
+
+
