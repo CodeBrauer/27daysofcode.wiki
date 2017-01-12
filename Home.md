@@ -4,7 +4,9 @@ Welcome to the 100daysofcode wiki!
 
 Some of my ideas - There are not much details but it gives you a quick overview what this projects are about...
 
-### - nth-child tester like [this one](http://nth-test.com/) (JS/CSS)
+### - nth-child tester (JS/CSS)
+
+like [nth-test.com](http://nth-test.com/) combined with [nth-child-tester @css-tricks](https://css-tricks.com/examples/nth-child-tester/)
 
 ### - MySQL parser for Sequel Pro (Electron?/Bash?)
 
