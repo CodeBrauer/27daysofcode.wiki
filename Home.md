@@ -15,3 +15,11 @@ mysql -udbu_13756 -pjjXYJr27Ls71vSzB -hdedicated1953.eu.my-server.com.de db_1375
 ```
 Or like wordpress `wp-config.php` files - so my I just copy them - execute my script and can paste it than perfectly into Sequel Pro.
 
+#### (3) Create Cron UI Element (JS)
+
+#### (4) Learn / Use PHP Generators
+
+#### (5) Ad generator (PHP)
+
+Just just pass a logo, button text and a primary text - and 1-3 strong words for matching color and stock images.
+Using the flickr API or unsplash.it
