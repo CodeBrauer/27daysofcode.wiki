@@ -4,9 +4,9 @@ Welcome to the 100daysofcode wiki!
 
 Some of my ideas - There are not much details but it gives you a quick overview what this projects are about...
 
-#### [1]  nth-child tester like [this one](http://nth-test.com/) (JS/CSS)
+#### (1)  nth-child tester like [this one](http://nth-test.com/) (JS/CSS)
 
-#### [2] MySQL parser for Sequel Pro (Electron?/Bash?)
+#### (2) MySQL parser for Sequel Pro (Electron?/Bash?)
 
 Often I have to copy 4 strings in 4 inputs to connect to a database, but what about just copying one string and my handy tool formats it for me?
 So my sources are often this quick connect strings, like: 
