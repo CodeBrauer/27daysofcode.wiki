@@ -8,7 +8,7 @@ Some of my ideas - There are not much details but it gives you a quick overview 
 
 like [nth-test.com](http://nth-test.com/) combined with [nth-child-tester @css-tricks](https://css-tricks.com/examples/nth-child-tester/)
 
-### - MySQL parser for Sequel Pro (Electron?/Bash?)
+### - ~~MySQL parser for Sequel Pro (Electron?/Bash?)~~ Done: [#13](https://github.com/CodeBrauer/100daysofcode/tree/master/013_2017-01-13_JS_SequelPaste)
 
 Often I have to copy 4 strings in 4 inputs to connect to a database, but what about just copying one string and my handy tool formats it for me?
 So my sources are often this quick connect strings, like: 
