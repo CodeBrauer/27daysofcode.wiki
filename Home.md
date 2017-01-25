@@ -4,6 +4,12 @@ Welcome to the 100daysofcode wiki!
 
 Some of my ideas - There are not much details but it gives you a quick overview what this projects are about...
 
+### - 
+
+### - News Livestream (reddit, Twitter aus mehreren hashtags, periscope, other sources)
+
+Add new columns/rows and widgets in them.
+
 ### - ~~nth-child tester (JS/CSS)~~ Done: [#20](https://codebrauer.github.io/100daysofcode/#day-020)
 
 like [nth-test.com](http://nth-test.com/) combined with [nth-child-tester @css-tricks](https://css-tricks.com/examples/nth-child-tester/)
