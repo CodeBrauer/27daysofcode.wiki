@@ -4,8 +4,6 @@ Welcome to the 100daysofcode wiki!
 
 Some of my ideas - There are not much details but it gives you a quick overview what this projects are about...
 
-### - 
-
 ### - News Livestream (reddit, Twitter aus mehreren hashtags, periscope, other sources)
 
 Add new columns/rows and widgets in them.
